@@ -1,0 +1,7 @@
+{
+  "name": "WorkPriorities",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/SoberFurry",
+  "description": "Set an ordered work-priority list per follower from the radial wheel. Convenience only - does not change game balance.",
+  "dependencies": []
+}

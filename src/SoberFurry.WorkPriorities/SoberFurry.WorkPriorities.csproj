@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>SoberFurry.WorkPriorities</AssemblyName>
+    <RootNamespace>SoberFurry.WorkPriorities</RootNamespace>
+    <Product>SoberFurry WorkPriorities</Product>
+    <Version>1.0.0</Version>
+    <Configuration Condition="'$(Configuration)' == ''">Release</Configuration>
+    <EmbedAllSources>true</EmbedAllSources>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Localization\en.json" />
+    <EmbeddedResource Include="Localization\ru.json" />
+  </ItemGroup>
+
+</Project>
